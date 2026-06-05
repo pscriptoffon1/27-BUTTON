@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+    box-sizing: border-box;
+}
+body{
+    background-image: url(https://avatars.mds.yandex.net/i?id=5ac553fc528f3436accc4971a45fd4bbcb6734e7-5865473-images-thumbs&n=13);
+    background-size: cover;
+    font-family: "Open Sans", sans-serif;
+}
+.hello{
+    width: 100%;
+    height: 70px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 5%;
+}
+.photo1{
+    width: 60%;
+    float: left;
+}
+.photo2{
+    width: 40%;
+    float: left;
+}
+.h1 a{
+  float: left;  
+  margin-left: 2%;
+  padding: 10px;
+  color: white;
+  background-color: black;
+  border-radius: 5px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  text-decoration: none;
+}
+.h1 a:active{
+    color: red;
+    background-color: yellow;
+    border: 1px solid black;
+}
+.h1 a:hover{
+    color: black;
+    background-color: white;
+    border: 1px solid rgb(235, 10, 10);
+}
+.hello2{
+    width: 85%;
+}
+.yyy{
+    width: 85%;
+    height: 170px;
+    background-color: aqua;
+    padding: 15px;
+    margin-bottom: 1%;
+    border-radius: 10px;
+}
+.ppp{
+    float: left;
+    border-radius: 10px;
+    width: 15%;
+}
+.jjj{
+    float: left;
+    width: 85%;
+}
